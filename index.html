@@ -1,1 +1,3227 @@
-<h1> hellon supriya handcrafts dmp </h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Handcrafted crochet and fuzzy wire gifts, flowers, bags, bouquets and cute accessories by Handcrafts by Supriya.">
+<title>Handcrafts by Supriya | Handmade With Love</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+
+/* =========================================
+   01. GLOBAL SETTINGS
+========================================= */
+
+:root {
+    --pink: #e9a8b5;
+    --dark-pink: #c8758a;
+    --light-pink: #fff0f3;
+    --cream: #fffaf5;
+    --brown: #684b43;
+    --dark: #382923;
+    --white: #ffffff;
+    --green: #9aaa83;
+    --shadow: 0 8px 30px rgba(104,75,67,0.10);
+    --transition: all .3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--brown);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    padding: 85px 7%;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 45px);
+    color: var(--dark);
+}
+
+.section-title p {
+    color: #987d75;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.section-title span {
+    color: var(--dark-pink);
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 27px;
+    border-radius: 30px;
+    border: none;
+    background: var(--dark-pink);
+    color: white;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background: var(--brown);
+    transform: translateY(-3px);
+}
+
+.heart {
+    color: var(--dark-pink);
+}
+
+/* =========================================
+   02. ANNOUNCEMENT BAR
+========================================= */
+
+.announcement {
+    background: var(--dark-pink);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.announcement i {
+    margin: 0 8px;
+}
+
+/* =========================================
+   03. HEADER AND NAVIGATION
+========================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,250,245,.97);
+    box-shadow: 0 2px 15px rgba(0,0,0,.04);
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 17px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: var(--light-pink);
+    display: grid;
+    place-items: center;
+    color: var(--dark-pink);
+    font-size: 21px;
+}
+
+.logo-text h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 27px;
+    color: var(--dark-pink);
+}
+
+.logo-text small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--brown);
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--dark-pink);
+}
+
+.nav-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.nav-icon {
+    border: none;
+    background: transparent;
+    font-size: 19px;
+    color: var(--brown);
+    position: relative;
+}
+
+.cart-count {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    background: var(--dark-pink);
+    color: white;
+    border-radius: 50%;
+    width: 17px;
+    height: 17px;
+    display: grid;
+    place-items: center;
+    font-size: 10px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 23px;
+    color: var(--brown);
+}
+
+/* =========================================
+   04. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 9%;
+    background: linear-gradient(120deg,#fff0f3,#fffaf5,#f8ede4);
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-label {
+    display: inline-block;
+    background: white;
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    color: var(--dark-pink);
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.hero-content h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: clamp(40px,5.5vw,70px);
+    line-height: 1.15;
+    color: var(--dark);
+}
+
+.hero-content h2 span {
+    color: var(--dark-pink);
+    font-family: 'Dancing Script',cursive;
+}
+
+.hero-content p {
+    margin: 22px 0 30px;
+    line-height: 1.9;
+    font-size: 14px;
+    color: #806a62;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--dark-pink);
+    color: var(--dark-pink);
+}
+
+.btn-outline:hover {
+    color: white;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 490px;
+    object-fit: cover;
+    border-radius: 48% 48% 15px 15px;
+    box-shadow: var(--shadow);
+}
+
+.floating-note {
+    position: absolute;
+    bottom: 30px;
+    left: -30px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    font-size: 13px;
+}
+
+.floating-note i {
+    color: var(--dark-pink);
+    margin-right: 7px;
+}
+
+/* =========================================
+   05. FEATURES
+========================================= */
+
+.features {
+    padding: 40px 7%;
+    background: white;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+}
+
+.feature-item i {
+    color: var(--dark-pink);
+    font-size: 25px;
+}
+
+.feature-item h4 {
+    font-size: 12px;
+    color: var(--dark);
+}
+
+.feature-item p {
+    font-size: 10px;
+    color: #a18c84;
+}
+
+/* =========================================
+   06. CATEGORY SECTION
+========================================= */
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.category-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    height: 290px;
+    cursor: pointer;
+}
+
+.category-card img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.category-card:hover img {
+    transform: scale(1.1);
+}
+
+.category-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 30px 15px 20px;
+    background: linear-gradient(transparent,rgba(40,20,20,.8));
+    color: white;
+}
+
+.category-info h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 23px;
+}
+
+.category-info p {
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+/* =========================================
+   07. PRODUCT SECTION
+========================================= */
+
+.products-section {
+    background: white;
+}
+
+.product-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    border: 1px solid #eed5d9;
+    background: white;
+    padding: 9px 20px;
+    border-radius: 25px;
+    color: var(--brown);
+    font-size: 12px;
+    transition: var(--transition);
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--dark-pink);
+    color: white;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: var(--cream);
+    border-radius: 14px;
+    overflow: hidden;
+    position: relative;
+    transition: var(--transition);
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.product-image {
+    height: 270px;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.07);
+}
+
+.product-badge {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    background: var(--dark-pink);
+    color: white;
+    font-size: 10px;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.wishlist {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: white;
+    border-radius: 50%;
+    color: var(--dark-pink);
+    font-size: 15px;
+}
+
+.product-details {
+    padding: 17px;
+}
+
+.product-details .category {
+    font-size: 10px;
+    color: var(--dark-pink);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-details h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 18px;
+    margin: 7px 0;
+}
+
+.product-details p {
+    font-size: 11px;
+    color: #99857d;
+    line-height: 1.6;
+    min-height: 35px;
+}
+
+.product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.price {
+    font-weight: 600;
+    color: var(--dark-pink);
+    font-size: 16px;
+}
+
+.add-cart {
+    background: var(--light-pink);
+    color: var(--dark-pink);
+    border: none;
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    transition: var(--transition);
+}
+
+.add-cart:hover {
+    background: var(--dark-pink);
+    color: white;
+}
+
+/* =========================================
+   08. ABOUT SECTION
+========================================= */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-images {
+    position: relative;
+}
+
+.about-main {
+    width: 85%;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-small {
+    position: absolute;
+    width: 190px;
+    height: 210px;
+    object-fit: cover;
+    right: 0;
+    bottom: -35px;
+    border: 10px solid var(--cream);
+    border-radius: 15px;
+}
+
+.about-content .subheading {
+    color: var(--dark-pink);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 43px;
+    color: var(--dark);
+    margin: 15px 0;
+}
+
+.about-content p {
+    font-size: 13px;
+    line-height: 2;
+    color: #8b756c;
+    margin-bottom: 18px;
+}
+
+.about-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.about-points div {
+    font-size: 12px;
+}
+
+.about-points i {
+    color: var(--dark-pink);
+    margin-right: 8px;
+}
+
+/* =========================================
+   09. CUSTOM ORDER SECTION
+========================================= */
+
+.custom-order {
+    background: linear-gradient(120deg,#f6dce1,#fff0f3);
+    text-align: center;
+}
+
+.custom-order h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 42px;
+    color: var(--dark);
+}
+
+.custom-order p {
+    max-width: 600px;
+    margin: 15px auto 25px;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.custom-order .btn {
+    background: var(--brown);
+}
+
+/* =========================================
+   10. BOUQUET SECTION
+========================================= */
+
+.bouquet-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.bouquet-card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.bouquet-card img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.bouquet-overlay {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 45px 20px 22px;
+    background: linear-gradient(transparent,rgba(35,20,20,.8));
+    color: white;
+}
+
+.bouquet-overlay h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 24px;
+}
+
+.bouquet-overlay p {
+    font-size: 11px;
+    margin: 7px 0;
+}
+
+/* =========================================
+   11. TESTIMONIALS
+========================================= */
+
+.testimonials {
+    background: #fff1f3;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.stars {
+    color: #e8b45d;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.testimonial-card p {
+    font-size: 12px;
+    line-height: 2;
+    color: #8d7770;
+}
+
+.testimonial-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.testimonial-user img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.testimonial-user h4 {
+    font-size: 12px;
+}
+
+.testimonial-user small {
+    font-size: 10px;
+    color: #a18c84;
+}
+
+/* =========================================
+   12. NEWSLETTER
+========================================= */
+
+.newsletter {
+    background: var(--brown);
+    text-align: center;
+    color: white;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 35px;
+}
+
+.newsletter p {
+    font-size: 12px;
+    margin: 12px 0 25px;
+    color: #e7d6cf;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 450px;
+    margin: auto;
+    background: white;
+    border-radius: 30px;
+    padding: 5px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px 17px;
+    border-radius: 30px;
+    min-width: 0;
+}
+
+.newsletter-form button {
+    border: none;
+    background: var(--dark-pink);
+    color: white;
+    border-radius: 30px;
+    padding: 12px 20px;
+}
+
+/* =========================================
+   13. CONTACT SECTION
+========================================= */
+
+.contact {
+    background: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.contact-info h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #8e7971;
+    margin-bottom: 25px;
+}
+
+.contact-detail {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.contact-detail i {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--light-pink);
+    color: var(--dark-pink);
+}
+
+.contact-detail h4 {
+    font-size: 12px;
+}
+
+.contact-detail span {
+    font-size: 11px;
+    color: #a18c84;
+}
+
+.contact-form {
+    background: var(--cream);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #efdfdc;
+    border-radius: 8px;
+    outline: none;
+    margin-bottom: 15px;
+    font-family: inherit;
+    font-size: 12px;
+    background: white;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--dark-pink);
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+/* =========================================
+   14. PAYMENT SECTION
+========================================= */
+
+.payment-section {
+    background: var(--light-pink);
+    text-align: center;
+}
+
+.payment-card {
+    background: white;
+    max-width: 650px;
+    padding: 40px;
+    border-radius: 20px;
+    margin: auto;
+    box-shadow: var(--shadow);
+}
+
+.payment-card i {
+    font-size: 40px;
+    color: var(--dark-pink);
+    margin-bottom: 15px;
+}
+
+.payment-card h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.payment-number {
+    font-size: 25px;
+    color: var(--dark-pink);
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin: 18px 0;
+}
+
+.payment-note {
+    font-size: 11px;
+    color: #99857d;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   15. FOOTER
+========================================= */
+
+footer {
+    background: #382923;
+    color: white;
+    padding: 65px 7% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+
+.footer-logo {
+    font-family: 'Dancing Script',cursive;
+    font-size: 30px;
+    color: #efb7c2;
+}
+
+.footer-column p {
+    font-size: 11px;
+    line-height: 2;
+    color: #d3bdb5;
+    margin-top: 15px;
+}
+
+.footer-column h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #efb7c2;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    font-size: 11px;
+    margin: 12px 0;
+    color: #d3bdb5;
+}
+
+.footer-column a:hover {
+    color: #efb7c2;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(255,255,255,.1);
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    background: var(--dark-pink);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,.1);
+    padding-top: 20px;
+    text-align: center;
+    font-size: 10px;
+    color: #c7aaa0;
+}
+
+/* =========================================
+   16. CART SIDEBAR
+========================================= */
+
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.4);
+    z-index: 2000;
+    display: none;
+}
+
+.cart-sidebar {
+    position: fixed;
+    right: -450px;
+    top: 0;
+    width: 400px;
+    max-width: 90%;
+    height: 100vh;
+    background: white;
+    z-index: 2001;
+    padding: 25px;
+    transition: .4s;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-sidebar.open {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-header h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 23px;
+}
+
+.close-cart {
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: var(--brown);
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px 0;
+}
+
+.cart-item {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f1e8e4;
+}
+
+.cart-item img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h4 {
+    font-size: 12px;
+}
+
+.cart-item-info p {
+    color: var(--dark-pink);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.quantity-controls {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.quantity-controls button {
+    width: 22px;
+    height: 22px;
+    background: var(--light-pink);
+    border: none;
+    border-radius: 50%;
+    color: var(--brown);
+}
+
+.remove-item {
+    border: none;
+    background: none;
+    color: #d18b8b;
+}
+
+.cart-footer {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.cart-footer .btn {
+    width: 100%;
+    text-align: center;
+}
+
+/* =========================================
+   17. PRODUCT MODAL
+========================================= */
+
+.product-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.6);
+    z-index: 3000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: white;
+    max-width: 750px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+}
+
+.modal-content img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+.modal-info {
+    padding: 40px 25px;
+}
+
+.modal-info h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.modal-info p {
+    font-size: 12px;
+    line-height: 2;
+    color: #907c73;
+}
+
+.modal-price {
+    color: var(--dark-pink);
+    font-size: 23px;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+.close-modal {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    background: white;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 20px;
+    z-index: 2;
+}
+
+/* =========================================
+   18. TOAST NOTIFICATION
+========================================= */
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%,120px);
+    background: var(--brown);
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 12px;
+    z-index: 5000;
+    transition: .4s;
+    opacity: 0;
+}
+
+.toast.show {
+    transform: translate(-50%,0);
+    opacity: 1;
+}
+
+/* =========================================
+   19. BACK TO TOP
+========================================= */
+
+.back-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 43px;
+    height: 43px;
+    border: none;
+    border-radius: 50%;
+    background: var(--dark-pink);
+    color: white;
+    z-index: 100;
+    display: none;
+}
+
+/* =========================================
+   20. RESPONSIVE DESIGN
+========================================= */
+
+@media(max-width:1100px) {
+
+    .product-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:850px) {
+
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        gap: 0;
+        display: none;
+        padding: 15px 0;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        padding: 14px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        max-width: 550px;
+        margin: auto;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .about-images {
+        max-width: 550px;
+        margin: auto;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:600px) {
+
+    section {
+        padding: 60px 5%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: 12px;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+    .product-details {
+        padding: 12px;
+    }
+
+    .product-details h3 {
+        font-size: 15px;
+    }
+
+    .product-details p {
+        font-size: 10px;
+    }
+
+    .category-grid {
+        gap: 12px;
+    }
+
+    .category-card {
+        height: 200px;
+    }
+
+    .bouquet-grid,
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bouquet-card img {
+        height: 300px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .hero-content h2 {
+        font-size: 43px;
+    }
+
+    .floating-note {
+        left: 0;
+        bottom: 10px;
+    }
+
+    .feature-grid {
+        gap: 20px 10px;
+    }
+
+    .feature-item {
+        justify-content: flex-start;
+    }
+
+    .feature-item h4 {
+        font-size: 10px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .modal-content {
+        grid-template-columns: 1fr;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .modal-content img {
+        height: 230px;
+        min-height: 230px;
+    }
+
+    .modal-info {
+        padding: 20px;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .payment-card {
+        padding: 25px 15px;
+    }
+
+    .payment-number {
+        font-size: 20px;
+    }
+
+}
+
+/* =========================================
+   21. ANIMATIONS
+========================================= */
+
+@keyframes float {
+    0%,100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: fadeIn 1s ease;
+}
+
+.hero-image {
+    animation: float 5s ease-in-out infinite;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    <i class="fa-solid fa-heart"></i>
+    Handmade With Love | Made Just For You
+    <i class="fa-solid fa-heart"></i>
+</div>
+
+<!-- HEADER -->
+<header>
+<nav class="navbar">
+
+    <a href="#home" class="logo">
+        <div class="logo-icon">
+            <i class="fa-solid fa-yarn"></i>
+        </div>
+        <div class="logo-text">
+            <h1>handcraftsbysupriya</h1>
+            <small>Made with love</small>
+        </div>
+    </a>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#bouquets">Bouquets</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+
+        <button class="nav-icon" id="openCart" aria-label="Open shopping cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+            <i class="fa-solid fa-sparkles"></i>
+            WELCOME TO OUR LITTLE HANDMADE WORLD
+        </div>
+
+        <h2>
+            Little Things,
+            <span>Big Love.</span>
+            Handmade For You.
+        </h2>
+
+        <p>
+            Welcome to Handcrafts by Supriya! Discover a magical
+            collection of crochet creations and adorable fuzzy wire
+            crafts. Every flower, bag, keychain and bouquet is
+            carefully handmade with love and creativity.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#products" class="btn">Explore Collection <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#about" class="btn btn-outline">Our Story</a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85"
+        alt="Beautiful handmade flower inspiration">
+
+        <div class="floating-note">
+            <i class="fa-solid fa-heart"></i>
+            Crafted with love, always!
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+<div class="features">
+
+    <div class="feature-grid">
+
+        <div class="feature-item">
+            <i class="fa-solid fa-hand-sparkles"></i>
+            <div>
+                <h4>100% Handmade</h4>
+                <p>Made with care</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fa-solid fa-gift"></i>
+            <div>
+                <h4>Perfect Gifts</h4>
+                <p>For every occasion</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fa-solid fa-palette"></i>
+            <div>
+                <h4>Custom Designs</h4>
+                <p>Your choice, your style</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <i class="fa-solid fa-heart"></i>
+            <div>
+                <h4>Made With Love</h4>
+                <p>Every little detail</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+
+    <div class="section-title">
+        <h2>Explore Our <span>Collections</span></h2>
+        <p>A little something special for everyone.</p>
+    </div>
+
+    <div class="category-grid">
+
+        <a href="#products" class="category-card" data-filter="crochet">
+            <img src="https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?auto=format&fit=crop&w=700&q=80" alt="Crochet collection">
+            <div class="category-info">
+                <h3>Crochet Collection</h3>
+                <p>Soft, cute and handmade.</p>
+            </div>
+        </a>
+
+        <a href="#products" class="category-card" data-filter="fuzzy">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80" alt="Flower collection">
+            <div class="category-info">
+                <h3>Fuzzy Wire Crafts</h3>
+                <p>Colorful little creations.</p>
+            </div>
+        </a>
+
+        <a href="#products" class="category-card" data-filter="bouquet">
+            <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=80" alt="Bouquet">
+            <div class="category-info">
+                <h3>Beautiful Bouquets</h3>
+                <p>Flowers that last forever.</p>
+            </div>
+        </a>
+
+        <a href="#products" class="category-card" data-filter="accessories">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=80" alt="Accessories">
+            <div class="category-info">
+                <h3>Cute Accessories</h3>
+                <p>Little things to adore.</p>
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+
+    <div class="section-title">
+        <h2>Our Lovely <span>Products</span></h2>
+        <p>Handmade treasures created specially for you.</p>
+    </div>
+
+    <div class="product-controls">
+
+        <button class="filter-btn active" data-filter="all">All Products</button>
+        <button class="filter-btn" data-filter="crochet">Crochet</button>
+        <button class="filter-btn" data-filter="fuzzy">Fuzzy Wire</button>
+        <button class="filter-btn" data-filter="bouquet">Bouquets</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="about-images">
+
+        <img
+        class="about-main"
+        src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=85"
+        alt="Beautiful flowers">
+
+        <img
+        class="about-small"
+        src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=500&q=80"
+        alt="Flower bouquet">
+
+    </div>
+
+    <div class="about-content">
+
+        <span class="subheading">A LITTLE ABOUT US</span>
+
+        <h2>Welcome to Our Handmade Wonderland</h2>
+
+        <p>
+            Handcrafts by Supriya is a little creative corner where
+            imagination becomes something beautiful. We believe that
+            handmade things carry emotions, memories and love.
+        </p>
+
+        <p>
+            From adorable crochet bags and soft scarves to colorful
+            fuzzy wire flowers and everlasting bouquets, each creation
+            is made with patience, creativity and attention to detail.
+        </p>
+
+        <div class="about-points">
+
+            <div><i class="fa-solid fa-check-circle"></i> Handmade products</div>
+            <div><i class="fa-solid fa-check-circle"></i> Custom orders</div>
+            <div><i class="fa-solid fa-check-circle"></i> Unique designs</div>
+            <div><i class="fa-solid fa-check-circle"></i> Gift packaging</div>
+
+        </div>
+
+        <a href="#contact" class="btn">Get In Touch</a>
+
+    </div>
+
+</section>
+
+<!-- CUSTOM ORDER -->
+<section class="custom-order">
+
+    <h2>Have Something Special in Mind?</h2>
+
+    <p>
+        Want a specific flower color, a customized crochet bag,
+        a cute keychain or a dreamy bouquet? We love creating
+        personalized handmade gifts just for you!
+    </p>
+
+    <a href="https://wa.me/9779823343908?text=Hello%20Handcrafts%20by%20Supriya!%20I%20want%20to%20place%20a%20custom%20order."
+    class="btn" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i>
+        Order Your Custom Creation
+    </a>
+
+</section>
+
+<!-- BOUQUETS -->
+<section id="bouquets">
+
+    <div class="section-title">
+        <h2>Everlasting <span>Bouquets</span></h2>
+        <p>Flowers that stay beautiful forever.</p>
+    </div>
+
+    <div class="bouquet-grid">
+
+        <div class="bouquet-card">
+
+            <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=800&q=85" alt="Romantic flower bouquet">
+
+            <div class="bouquet-overlay">
+                <h3>Crochet Flower Bouquet</h3>
+                <p>Soft handmade flowers for your special person.</p>
+                <a href="#products" class="btn">Explore</a>
+            </div>
+
+        </div>
+
+        <div class="bouquet-card">
+
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=85" alt="Colorful flower bouquet">
+
+            <div class="bouquet-overlay">
+                <h3>Fuzzy Wire Bouquet</h3>
+                <p>Adorable colorful flowers made with fuzzy wire.</p>
+                <a href="#products" class="btn">Explore</a>
+            </div>
+
+        </div>
+
+        <div class="bouquet-card">
+
+            <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=85" alt="Gift bouquet">
+
+            <div class="bouquet-overlay">
+                <h3>Mixed Flower Bouquet</h3>
+                <p>A dreamy combination of handmade flowers.</p>
+                <a href="#products" class="btn">Explore</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+
+    <div class="section-title">
+        <h2>Sweet Words <span>From Customers</span></h2>
+        <p>Little happiness shared by our lovely customers.</p>
+    </div>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                "The handmade flowers are so pretty! The details
+                are amazing and the packaging is adorable."
+            </p>
+
+            <div class="testimonial-user">
+                <img src="https://i.pravatar.cc/100?img=47" alt="Customer">
+                <div>
+                    <h4>Happy Customer</h4>
+                    <small>Lovely purchase</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                "I ordered a cute crochet gift and absolutely
+                loved it. Everything was made with so much care."
+            </p>
+
+            <div class="testimonial-user">
+                <img src="https://i.pravatar.cc/100?img=44" alt="Customer">
+                <div>
+                    <h4>Happy Customer</h4>
+                    <small>Lovely purchase</small>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                "Such beautiful fuzzy wire flowers! They are
+                unique, colorful and perfect for gifting."
+            </p>
+
+            <div class="testimonial-user">
+                <img src="https://i.pravatar.cc/100?img=49" alt="Customer">
+                <div>
+                    <h4>Happy Customer</h4>
+                    <small>Lovely purchase</small>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+
+    <h2>Stay in Our Little Craft World!</h2>
+
+    <p>Subscribe for new collections, cute creations and special updates.</p>
+
+    <form class="newsletter-form" id="newsletterForm">
+
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+
+        <button type="submit">Subscribe</button>
+
+    </form>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <div class="section-title">
+        <h2>Let's <span>Connect</span></h2>
+        <p>We would love to hear from you!</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-info">
+
+            <h3>Get In Touch With Us</h3>
+
+            <p>
+                Have questions about a product? Want to order
+                something special? Send us a message and let's
+                create something beautiful together.
+            </p>
+
+            <div class="contact-detail">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                <div>
+                    <h4>WhatsApp / Order Contact</h4>
+                    <span>9823343908</span>
+                </div>
+
+            </div>
+
+            <div class="contact-detail">
+
+                <i class="fa-solid fa-gift"></i>
+
+                <div>
+                    <h4>Custom Orders</h4>
+                    <span>Personalized handmade creations</span>
+                </div>
+
+            </div>
+
+            <div class="contact-detail">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <div>
+                    <h4>Our Promise</h4>
+                    <span>Made with love and creativity</span>
+                </div>
+
+            </div>
+
+            <a
+            href="https://wa.me/9779823343908"
+            target="_blank"
+            rel="noopener"
+            class="btn">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                Chat With Us
+
+            </a>
+
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" id="customerName" placeholder="Your Name" required>
+
+            <input type="email" id="customerEmail" placeholder="Your Email" required>
+
+            <input type="tel" id="customerPhone" placeholder="Your Phone Number">
+
+            <select id="customerSubject" required>
+                <option value="">Select Your Interest</option>
+                <option>Crochet Products</option>
+                <option>Fuzzy Wire Products</option>
+                <option>Flower Bouquet</option>
+                <option>Custom Order</option>
+                <option>Payment Information</option>
+                <option>Other</option>
+            </select>
+
+            <textarea id="customerMessage" placeholder="Write your message here..." required></textarea>
+
+            <button type="submit" class="btn">
+                <i class="fa-solid fa-paper-plane"></i>
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- PAYMENT -->
+<section class="payment-section" id="payment">
+
+    <div class="section-title">
+        <h2>Easy <span>Payment</span></h2>
+        <p>Let's make your handmade shopping experience simple.</p>
+    </div>
+
+    <div class="payment-card">
+
+        <i class="fa-solid fa-wallet"></i>
+
+        <h3>Payment & Order Contact</h3>
+
+        <p class="payment-note">
+            For payment details, order confirmation and payment
+            instructions, please contact us using the number below.
+            Confirm the payment method and amount directly with us
+            before making a transfer.
+        </p>
+
+        <div class="payment-number">9823343908</div>
+
+        <a
+        href="https://wa.me/9779823343908?text=Hello!%20I%20would%20like%20to%20know%20the%20payment%20details%20for%20my%20order."
+        target="_blank"
+        rel="noopener"
+        class="btn">
+
+            <i class="fa-brands fa-whatsapp"></i>
+            Contact for Payment
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-grid">
+
+        <div class="footer-column">
+
+            <a href="#home" class="footer-logo">
+                handcraftsbysupriya
+            </a>
+
+            <p>
+                A little handmade happiness in every creation.
+                Bringing beautiful crochet and fuzzy wire crafts
+                into your world, one stitch at a time.
+            </p>
+
+            <div class="social-links">
+
+                <!-- Replace # with your actual social media profile URLs -->
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://wa.me/9779823343908" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="#" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Shop Products</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Our Products</h3>
+
+            <ul>
+                <li><a href="#products">Crochet Bags</a></li>
+                <li><a href="#products">Crochet Flowers</a></li>
+                <li><a href="#products">Scarves & Gloves</a></li>
+                <li><a href="#products">Fuzzy Wire Flowers</a></li>
+                <li><a href="#bouquets">Handmade Bouquets</a></li>
+            </ul>
+
+        </div>
+
+        <div class="footer-column">
+
+            <h3>Contact Us</h3>
+
+            <ul>
+                <li><i class="fa-brands fa-whatsapp"></i> 9823343908</li>
+                <li><i class="fa-solid fa-heart"></i> Made in Nepal</li>
+                <li><i class="fa-solid fa-gift"></i> Custom Orders Available</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © <span id="currentYear"></span> Handcrafts by Supriya.
+        All Rights Reserved. Made with <span class="heart">♥</span> in Nepal.
+    </div>
+
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<div class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+
+        <h3>Your Shopping Bag <i class="fa-solid fa-heart heart"></i></h3>
+
+        <button class="close-cart" id="closeCart" aria-label="Close cart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems">
+
+        <p style="text-align:center;color:#999;font-size:13px;margin-top:30px;">
+            Your shopping bag is empty.
+        </p>
+
+    </div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+            <span>Total</span>
+            <span id="cartTotal">Rs. 0</span>
+        </div>
+
+        <a
+        href="https://wa.me/9779823343908"
+        id="checkoutButton"
+        class="btn"
+        target="_blank"
+        rel="noopener">
+
+            <i class="fa-brands fa-whatsapp"></i>
+            Order on WhatsApp
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- PRODUCT MODAL -->
+<div class="product-modal" id="productModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal" id="closeModal" aria-label="Close product details">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <img id="modalImage" src="" alt="Product">
+
+        <div class="modal-info">
+
+            <span class="heart">HANDMADE WITH LOVE</span>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <div class="modal-price" id="modalPrice"></div>
+
+            <button class="btn" id="modalAddCart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                Add To Bag
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- =========================================
+     JAVASCRIPT + JQUERY
+========================================= -->
+
+<script>
+
+/* =========================================
+   01. PRODUCT DATABASE
+========================================= */
+
+const products = [
+
+    {
+        id: 1,
+        name: "Crochet Rose Flower",
+        category: "crochet",
+        price: 250,
+        badge: "Bestseller",
+        image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80",
+        description: "A beautiful handmade crochet rose flower. A lovely little gift that lasts forever."
+    },
+
+    {
+        id: 2,
+        name: "Crochet Mini Bag",
+        category: "crochet",
+        price: 1200,
+        badge: "Popular",
+        image: "https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=700&q=80",
+        description: "A cute handmade crochet bag for everyday outfits and special occasions."
+    },
+
+    {
+        id: 3,
+        name: "Crochet Daisy Flower",
+        category: "crochet",
+        price: 220,
+        badge: "Cute",
+        image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=80",
+        description: "A sweet handmade daisy flower with lovely details."
+    },
+
+    {
+        id: 4,
+        name: "Crochet Teddy Keychain",
+        category: "accessories",
+        price: 350,
+        badge: "New",
+        image: "https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=700&q=80",
+        description: "An adorable handmade crochet teddy keychain for your bag or keys."
+    },
+
+    {
+        id: 5,
+        name: "Crochet Winter Scarf",
+        category: "crochet",
+        price: 950,
+        badge: "Warm",
+        image: "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=700&q=80",
+        description: "A soft handmade crochet scarf to keep you cozy and stylish."
+    },
+
+    {
+        id: 6,
+        name: "Crochet Gloves",
+        category: "crochet",
+        price: 650,
+        badge: "Cozy",
+        image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=80",
+        description: "Cute and comfortable handmade crochet gloves."
+    },
+
+    {
+        id: 7,
+        name: "Fuzzy Wire Tulip",
+        category: "fuzzy",
+        price: 180,
+        badge: "Popular",
+        image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80",
+        description: "A colorful fuzzy wire tulip that brings a little happiness to any room."
+    },
+
+    {
+        id: 8,
+        name: "Fuzzy Wire Rose",
+        category: "fuzzy",
+        price: 200,
+        badge: "Cute",
+        image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=80",
+        description: "A beautiful fuzzy wire rose, perfect for gifting."
+    },
+
+    {
+        id: 9,
+        name: "Fuzzy Wire Butterfly",
+        category: "fuzzy",
+        price: 150,
+        badge: "New",
+        image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80",
+        description: "A cute colorful fuzzy wire butterfly handmade with love."
+    },
+
+    {
+        id: 10,
+        name: "Fuzzy Wire Keychain",
+        category: "accessories",
+        price: 180,
+        badge: "Cute",
+        image: "https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=700&q=80",
+        description: "A soft and colorful fuzzy wire keychain for your everyday accessories."
+    },
+
+    {
+        id: 11,
+        name: "Crochet Flower Bouquet",
+        category: "bouquet",
+        price: 1800,
+        badge: "Special",
+        image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=80",
+        description: "A gorgeous handmade crochet flower bouquet, perfect for birthdays and anniversaries."
+    },
+
+    {
+        id: 12,
+        name: "Fuzzy Wire Bouquet",
+        category: "bouquet",
+        price: 1500,
+        badge: "Gift Idea",
+        image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80",
+        description: "A colorful everlasting bouquet made with beautiful fuzzy wire flowers."
+    },
+
+    {
+        id: 13,
+        name: "Crochet Hair Bow",
+        category: "accessories",
+        price: 250,
+        badge: "Cute",
+        image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=80",
+        description: "A cute crochet hair accessory for your everyday style."
+    },
+
+    {
+        id: 14,
+        name: "Crochet Mini Purse",
+        category: "crochet",
+        price: 850,
+        badge: "Trending",
+        image: "https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=700&q=80",
+        description: "A stylish little crochet purse with a lovely handmade finish."
+    },
+
+    {
+        id: 15,
+        name: "Fuzzy Wire Daisy",
+        category: "fuzzy",
+        price: 180,
+        badge: "Sweet",
+        image: "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=700&q=80",
+        description: "A beautiful handmade fuzzy wire daisy."
+    },
+
+    {
+        id: 16,
+        name: "Mixed Flower Bouquet",
+        category: "bouquet",
+        price: 2200,
+        badge: "Premium",
+        image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=700&q=80",
+        description: "A special mixed bouquet of beautiful handmade flowers."
+    },
+
+    {
+        id: 17,
+        name: "Crochet Keychain",
+        category: "accessories",
+        price: 200,
+        badge: "Gift",
+        image: "https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=700&q=80",
+        description: "A little handmade crochet charm for your keys and bags."
+    },
+
+    {
+        id: 18,
+        name: "Crochet Flower Headband",
+        category: "accessories",
+        price: 450,
+        badge: "Lovely",
+        image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=80",
+        description: "A lovely handmade headband with beautiful crochet details."
+    },
+
+    {
+        id: 19,
+        name: "Fuzzy Wire Sunflower",
+        category: "fuzzy",
+        price: 250,
+        badge: "Bestseller",
+        image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80",
+        description: "A cheerful fuzzy wire sunflower that brightens every space."
+    },
+
+    {
+        id: 20,
+        name: "Crochet Bucket Hat",
+        category: "crochet",
+        price: 900,
+        badge: "Trending",
+        image: "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=700&q=80",
+        description: "A handmade crochet bucket hat with a cute and comfortable design."
+    }
+
+];
+
+
+/* =========================================
+   02. APPLICATION STATE
+========================================= */
+
+let cart = [];
+
+let currentProduct = null;
+
+let currentFilter = "all";
+
+
+/* =========================================
+   03. PRICE FORMATTER
+========================================= */
+
+function formatPrice(amount) {
+
+    return "Rs. " + Number(amount).toLocaleString("en-IN");
+
+}
+
+
+/* =========================================
+   04. DISPLAY PRODUCTS
+========================================= */
+
+function renderProducts(filter = "all") {
+
+    const grid = $("#productGrid");
+
+    grid.empty();
+
+    let filteredProducts = products.filter(product => {
+
+        return filter === "all" || product.category === filter;
+
+    });
+
+    if (filteredProducts.length === 0) {
+
+        grid.html("<p>No products found.</p>");
+
+        return;
+
+    }
+
+    filteredProducts.forEach(product => {
+
+        const card = `
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                    src="${product.image}"
+                    alt="${product.name}"
+                    loading="lazy">
+
+                    <span class="product-badge">
+                        ${product.badge}
+                    </span>
+
+                    <button
+                    class="wishlist"
+                    data-id="${product.id}"
+                    aria-label="Add to wishlist">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
+
+                <div class="product-details">
+
+                    <span class="category">
+                        ${product.category}
+                    </span>
+
+                    <h3>${product.name}</h3>
+
+                    <p>${product.description}</p>
+
+                    <div class="product-bottom">
+
+                        <span class="price">
+                            ${formatPrice(product.price)}
+                        </span>
+
+                        <button
+                        class="add-cart"
+                        data-id="${product.id}"
+                        aria-label="Add ${product.name} to cart">
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                    <button
+                    class="view-product"
+                    data-id="${product.id}"
+                    style="margin-top:12px;border:none;background:none;color:#c8758a;font-size:11px;">
+
+                        View Details <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        `;
+
+        grid.append(card);
+
+    });
+
+}
+
+
+/* =========================================
+   05. PRODUCT FILTER
+========================================= */
+
+$(".filter-btn").on("click", function() {
+
+    $(".filter-btn").removeClass("active");
+
+    $(this).addClass("active");
+
+    currentFilter = $(this).data("filter");
+
+    renderProducts(currentFilter);
+
+});
+
+
+/* =========================================
+   06. CATEGORY FILTER
+========================================= */
+
+$(".category-card").on("click", function() {
+
+    const filter = $(this).data("filter");
+
+    $(".filter-btn").removeClass("active");
+
+    $(`.filter-btn[data-filter="${filter}"]`).addClass("active");
+
+    currentFilter = filter;
+
+    renderProducts(filter);
+
+});
+
+
+/* =========================================
+   07. ADD TO CART
+========================================= */
+
+function addToCart(productId) {
+
+    const product = products.find(p => p.id === productId);
+
+    if (!product) return;
+
+    const existingItem = cart.find(item => item.id === productId);
+
+    if (existingItem) {
+
+        existingItem.quantity++;
+
+    } else {
+
+        cart.push({
+
+            id: product.id,
+
+            name: product.name,
+
+            price: product.price,
+
+            image: product.image,
+
+            quantity: 1
+
+        });
+
+    }
+
+    updateCart();
+
+    showToast(product.name + " added to your bag!");
+
+}
+
+
+$(document).on("click", ".add-cart", function() {
+
+    const id = Number($(this).data("id"));
+
+    addToCart(id);
+
+});
+
+
+/* =========================================
+   08. CART UPDATE
+========================================= */
+
+function updateCart() {
+
+    const cartItems = $("#cartItems");
+
+    cartItems.empty();
+
+    let total = 0;
+
+    let count = 0;
+
+    if (cart.length === 0) {
+
+        cartItems.html(`
+
+            <p style="text-align:center;color:#999;font-size:13px;margin-top:30px;">
+
+                Your shopping bag is empty.
+
+            </p>
+
+        `);
+
+    }
+
+    cart.forEach(item => {
+
+        total += item.price * item.quantity;
+
+        count += item.quantity;
+
+        const cartItem = `
+
+            <div class="cart-item">
+
+                <img src="${item.image}" alt="${item.name}">
+
+                <div class="cart-item-info">
+
+                    <h4>${item.name}</h4>
+
+                    <p>${formatPrice(item.price)}</p>
+
+                    <div class="quantity-controls">
+
+                        <button
+                        class="decrease"
+                        data-id="${item.id}"
+                        aria-label="Decrease quantity">-</button>
+
+                        <span>${item.quantity}</span>
+
+                        <button
+                        class="increase"
+                        data-id="${item.id}"
+                        aria-label="Increase quantity">+</button>
+
+                    </div>
+
+                </div>
+
+                <button
+                class="remove-item"
+                data-id="${item.id}"
+                aria-label="Remove item">
+
+                    <i class="fa-solid fa-trash"></i>
+
+                </button>
+
+            </div>
+
+        `;
+
+        cartItems.append(cartItem);
+
+    });
+
+    $("#cartCount").text(count);
+
+    $("#cartTotal").text(formatPrice(total));
+
+    updateCheckoutLink();
+
+}
+
+
+/* =========================================
+   09. INCREASE QUANTITY
+========================================= */
+
+$(document).on("click", ".increase", function() {
+
+    const id = Number($(this).data("id"));
+
+    const item = cart.find(p => p.id === id);
+
+    if (item) {
+
+        item.quantity++;
+
+        updateCart();
+
+    }
+
+});
+
+
+/* =========================================
+   10. DECREASE QUANTITY
+========================================= */
+
+$(document).on("click", ".decrease", function() {
+
+    const id = Number($(this).data("id"));
+
+    const item = cart.find(p => p.id === id);
+
+    if (item) {
+
+        item.quantity--;
+
+        if (item.quantity <= 0) {
+
+            cart = cart.filter(p => p.id !== id);
+
+        }
+
+        updateCart();
+
+    }
+
+});
+
+
+/* =========================================
+   11. REMOVE CART ITEM
+========================================= */
+
+$(document).on("click", ".remove-item", function() {
+
+    const id = Number($(this).data("id"));
+
+    cart = cart.filter(item => item.id !== id);
+
+    updateCart();
+
+    showToast("Product removed from bag.");
+
+});
+
+
+/* =========================================
+   12. UPDATE WHATSAPP CHECKOUT
+========================================= */
+
+function updateCheckoutLink() {
+
+    let message = "Hello Handcrafts by Supriya!%0A%0AI would like to order:%0A";
+
+    let total = 0;
+
+    cart.forEach(item => {
+
+        message += `- ${encodeURIComponent(item.name)} x ${item.quantity}: ${encodeURIComponent(formatPrice(item.price * item.quantity))}%0A`;
+
+        total += item.price * item.quantity;
+
+    });
+
+    message += `%0ATotal: ${encodeURIComponent(formatPrice(total))}`;
+
+    message += "%0A%0APlease confirm availability and payment details.";
+
+    const link = "https://wa.me/9779823343908?text=" + message;
+
+    $("#checkoutButton").attr("href", link);
+
+    if (cart.length === 0) {
+
+        $("#checkoutButton").attr("href", "https://wa.me/9779823343908");
+
+    }
+
+}
+
+
+/* =========================================
+   13. OPEN CART
+========================================= */
+
+function openCart() {
+
+    $("#cartSidebar").addClass("open");
+
+    $("#cartOverlay").fadeIn(200);
+
+    $("body").css("overflow", "hidden");
+
+}
+
+
+$("#openCart").on("click", openCart);
+
+
+/* =========================================
+   14. CLOSE CART
+========================================= */
+
+function closeCart() {
+
+    $("#cartSidebar").removeClass("open");
+
+    $("#cartOverlay").fadeOut(200);
+
+    $("body").css("overflow", "");
+
+}
+
+
+$("#closeCart").on("click", closeCart);
+
+$("#cartOverlay").on("click", closeCart);
+
+
+/* =========================================
+   15. PRODUCT DETAILS MODAL
+========================================= */
+
+$(document).on("click", ".view-product", function() {
+
+    const id = Number($(this).data("id"));
+
+    const product = products.find(p => p.id === id);
+
+    if (!product) return;
+
+    currentProduct = product;
+
+    $("#modalImage").attr("src", product.image);
+
+    $("#modalImage").attr("alt", product.name);
+
+    $("#modalTitle").text(product.name);
+
+    $("#modalDescription").text(product.description);
+
+    $("#modalPrice").text(formatPrice(product.price));
+
+    $("#productModal").css("display", "flex");
+
+    $("body").css("overflow", "hidden");
+
+});
+
+
+/* =========================================
+   16. ADD PRODUCT FROM MODAL
+========================================= */
+
+$("#modalAddCart").on("click", function() {
+
+    if (currentProduct) {
+
+        addToCart(currentProduct.id);
+
+        $("#productModal").fadeOut(200);
+
+        $("body").css("overflow", "");
+
+    }
+
+});
+
+
+/* =========================================
+   17. CLOSE PRODUCT MODAL
+========================================= */
+
+$("#closeModal").on("click", function() {
+
+    $("#productModal").fadeOut(200);
+
+    $("body").css("overflow", "");
+
+});
+
+
+$("#productModal").on("click", function(e) {
+
+    if (e.target === this) {
+
+        $(this).fadeOut(200);
+
+        $("body").css("overflow", "");
+
+    }
+
+});
+
+
+/* =========================================
+   18. WISHLIST
+========================================= */
+
+let wishlist = [];
+
+$(document).on("click", ".wishlist", function() {
+
+    const id = Number($(this).data("id"));
+
+    const icon = $(this).find("i");
+
+    if (wishlist.includes(id)) {
+
+        wishlist = wishlist.filter(item => item !== id);
+
+        icon.removeClass("fa-solid").addClass("fa-regular");
+
+        showToast("Removed from wishlist.");
+
+    } else {
+
+        wishlist.push(id);
+
+        icon.removeClass("fa-regular").addClass("fa-solid");
+
+        showToast("Added to your wishlist!");
+
+    }
+
+});
+
+
+/* =========================================
+   19. MOBILE MENU
+========================================= */
+
+$("#menuToggle").on("click", function() {
+
+    $(".nav-links").slideToggle(250);
+
+    const icon = $(this).find("i");
+
+    icon.toggleClass("fa-bars fa-xmark");
+
+});
+
+
+$(".nav-links a").on("click", function() {
+
+    if ($(window).width() <= 850) {
+
+        $(".nav-links").slideUp(200);
+
+        $("#menuToggle i")
+        .removeClass("fa-xmark")
+        .addClass("fa-bars");
+
+    }
+
+});
+
+
+/* =========================================
+   20. CATEGORY NAVIGATION
+========================================= */
+
+$(".category-card").on("mouseenter", function() {
+
+    $(this).find("img").css("filter", "brightness(.85)");
+
+});
+
+$(".category-card").on("mouseleave", function() {
+
+    $(this).find("img").css("filter", "brightness(1)");
+
+});
+
+
+/* =========================================
+   21. TOAST MESSAGE
+========================================= */
+
+let toastTimer;
+
+function showToast(message) {
+
+    $("#toast").text(message);
+
+    $("#toast").addClass("show");
+
+    clearTimeout(toastTimer);
+
+    toastTimer = setTimeout(function() {
+
+        $("#toast").removeClass("show");
+
+    }, 2500);
+
+}
+
+
+/* =========================================
+   22. CONTACT FORM
+========================================= */
+
+$("#contactForm").on("submit", function(e) {
+
+    e.preventDefault();
+
+    const name = $("#customerName").val().trim();
+
+    const email = $("#customerEmail").val().trim();
+
+    const phone = $("#customerPhone").val().trim();
+
+    const subject = $("#customerSubject").val();
+
+    const message = $("#customerMessage").val().trim();
+
+    if (!name || !email || !subject || !message) {
+
+        showToast("Please complete all required fields.");
+
+        return;
+
+    }
+
+    const whatsappMessage =
+
+        `Hello Handcrafts by Supriya!%0A%0A` +
+
+        `Name: ${encodeURIComponent(name)}%0A` +
+
+        `Email: ${encodeURIComponent(email)}%0A` +
+
+        `Phone: ${encodeURIComponent(phone)}%0A` +
+
+        `Interest: ${encodeURIComponent(subject)}%0A` +
+
+        `Message: ${encodeURIComponent(message)}`;
+
+    const whatsappURL =
+
+        "https://wa.me/9779823343908?text=" + whatsappMessage;
+
+    window.open(whatsappURL, "_blank", "noopener");
+
+    showToast("Opening WhatsApp to send your message!");
+
+    this.reset();
+
+});
+
+
+/* =========================================
+   23. NEWSLETTER FORM
+========================================= */
+
+$("#newsletterForm").on("submit", function(e) {
+
+    e.preventDefault();
+
+    const email = $("#newsletterEmail").val().trim();
+
+    if (!email) return;
+
+    showToast("Thank you for subscribing!");
+
+    this.reset();
+
+});
+
+
+/* =========================================
+   24. BACK TO TOP
+========================================= */
+
+$(window).on("scroll", function() {
+
+    if ($(this).scrollTop() > 400) {
+
+        $("#backTop").fadeIn(200);
+
+    } else {
+
+        $("#backTop").fadeOut(200);
+
+    }
+
+});
+
+
+$("#backTop").on("click", function() {
+
+    $("html, body").animate({
+
+        scrollTop: 0
+
+    }, 700);
+
+});
+
+
+/* =========================================
+   25. SMOOTH NAVIGATION
+========================================= */
+
+$('a[href^="#"]').on("click", function(e) {
+
+    const target = $(this).attr("href");
+
+    if (target && target.length > 1 && $(target).length) {
+
+        e.preventDefault();
+
+        $("html, body").animate({
+
+            scrollTop: $(target).offset().top - 75
+
+        }, 650);
+
+    }
+
+});
+
+
+/* =========================================
+   26. IMAGE ERROR HANDLING
+========================================= */
+
+$(document).on("error", "img", function() {
+
+    $(this).attr(
+
+        "src",
+
+        "https://placehold.co/600x600/fff0f3/c8758a?text=Handmade+With+Love"
+
+    );
+
+});
+
+
+/* =========================================
+   27. CURRENT YEAR
+========================================= */
+
+$("#currentYear").text(new Date().getFullYear());
+
+
+/* =========================================
+   28. INITIALIZE WEBSITE
+========================================= */
+
+$(document).ready(function() {
+
+    renderProducts();
+
+    updateCart();
+
+    console.log("Handcrafts by Supriya website loaded successfully!");
+
+});
+
+
+/* =========================================
+   29. KEYBOARD SHORTCUTS
+========================================= */
+
+$(document).on("keydown", function(e) {
+
+    if (e.key === "Escape") {
+
+        closeCart();
+
+        $("#productModal").fadeOut(200);
+
+        $("body").css("overflow", "");
+
+    }
+
+});
+
+
+/* =========================================
+   30. RESPONSIVE MENU CONTROL
+========================================= */
+
+$(window).on("resize", function() {
+
+    if ($(window).width() > 850) {
+
+        $(".nav-links").removeAttr("style");
+
+        $("#menuToggle i")
+        .removeClass("fa-xmark")
+        .addClass("fa-bars");
+
+    }
+
+});
+
+
+</script>
+
+</body>
+</html>
